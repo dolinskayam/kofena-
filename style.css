@@ -1,0 +1,121 @@
+body {
+    background-color:black;
+    font-size: 20px;
+    width: 1000px;
+    margin: 0 auto;
+    padding: 0 auto;
+}
+
+
+header {
+    background-image: url("https://learn.algoritmika.org/uploads/student/70524572/6b0c32eb4869f.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    color: white;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-around;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.product {
+    width: 300px;
+    background-color: white;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px 1px 10px 5px; 
+}
+
+.photos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.photo img {
+    width: 200px;
+    border-radius: 15px;
+}
+
+.photo {
+    width: 200px;
+    margin: 10px;
+}
+
+.catalog {
+    border-bottom: 1px solid #797979;
+}
+
+.men {
+    color: white;
+}
+
+.gallery {
+    border-bottom: 1px solid #797979;
+    color: white;
+}
+
+.adout {
+    color: white;
+    border-bottom: 1px solid #797979;
+}
+
+.price {
+    font-size: 25px;
+}
+
+.nav-link {
+    margin: 20px;
+    color: white;
+    padding-top: 20px;
+    text-decoration: none;
+}
+
+.header_info {
+    margin-left: 50px;
+}
+
+.his {
+    border: 2px solid #9B9B9B;
+    color: white;
+    border-radius: 15px;
+    padding: 7px;
+    text-decoration: none;
+}
+
+.his:hover {
+    background-color: #B6B6B6;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+.podval {
+    color: white;
+    padding-top: 70px;
+    padding-bottom: 10px;
+    padding-right: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.kofen {
+    float: right;
+}
+
+footer {
+    border-bottom: 1px solid #797979;
+    padding-left: 30px; 
+}
+
+
